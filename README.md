@@ -4,7 +4,7 @@
 
 <br/>
 
-### FULL-STACK DEVELOPER / CREATIVE UI ENGINEER
+### FULL-STACK DEVELOPER | CREATIVE UI ENGINEER
 
 *I turn complex ideas into elegant, functional and scalable digital experiences.*
 
