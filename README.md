@@ -10,9 +10,15 @@
 
 <br/>
 
-<a href="https://github.com/Moi-29"><img src="https://img.shields.io/badge/GITHUB-080B12?style=for-the-badge&logo=github&logoColor=00E5C3" /></a>
-<a href="https://www.linkedin.com/in/moibon-berhanu-79198a324/"><img src="https://img.shields.io/badge/LINKEDIN-080B12?style=for-the-badge&logo=linkedin&logoColor=00E5C3" /></a>
-<a href="mailto:moibonberhau6@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-080B12?style=for-the-badge&logo=gmail&logoColor=00E5C3" /></a>
+<a href="https://github.com/Moi-29">
+<img src="https://img.shields.io/badge/GITHUB-080B12?style=for-the-badge&logo=github&logoColor=00E5C3" />
+</a>
+<a href="https://www.linkedin.com/in/moibon-berhanu-79198a324/">
+<img src="https://img.shields.io/badge/LINKEDIN-080B12?style=for-the-badge&logo=linkedin&logoColor=00E5C3" />
+</a>
+<a href="mailto:moibonberhau6@gmail.com">
+<img src="https://img.shields.io/badge/LET'S_TALK-080B12?style=for-the-badge&logo=gmail&logoColor=00E5C3" />
+</a>
 
 <br/><br/>
 
@@ -24,7 +30,7 @@
 
 <div align="center">
 
-## 01 / THE DEVELOPER
+## THE DEVELOPER
 
 **Building with purpose. Designing with intention. Engineering for scale.**
 
@@ -34,7 +40,7 @@
 <tr>
 <td width="38%" valign="middle" align="center">
 
-<img src="https://raw.githubusercontent.com/Moi-29/Moi-29/main/profile.jpg" width="210" />
+<img src="https://raw.githubusercontent.com/Moi-29/Moi-29/main/mo.jpg" width="210" />
 
 <br/><br/>
 
@@ -64,7 +70,7 @@ I believe great software should not only work exceptionally well. It should feel
 
 <div align="center">
 
-## 02 / THE TECHNOLOGY
+## THE TECHNOLOGY
 
 *My tools. My environment. My engineering playground.*
 
@@ -105,7 +111,7 @@ I believe great software should not only work exceptionally well. It should feel
 
 <div align="center">
 
-## 03 / GITHUB ACTIVITY
+## GITHUB ACTIVITY
 
 *Consistency is part of the craft.*
 
@@ -125,7 +131,7 @@ I believe great software should not only work exceptionally well. It should feel
 
 <div align="center">
 
-## 04 / CONTRIBUTION JOURNEY
+## CONTRIBUTION JOURNEY
 
 *Every contribution is another step forward.*
 
@@ -139,7 +145,7 @@ I believe great software should not only work exceptionally well. It should feel
 
 <div align="center">
 
-## 05 / BEYOND THE CODE
+## BEYOND THE CODE
 
 **Good engineering starts with curiosity.**
 
